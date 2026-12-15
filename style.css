@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: grid;
+    grid-template: 1fr 1fr 1fr / 1fr 1fr 1fr;
+}
+
+.header {
+    background-color: whitesmoke;
+    grid-column: 2 / 4;
+
+}
+
+.dashboard {
+    background-color: lightblue;
+    grid-column: 1 / 2;
+    grid-row: 1 / -1;
+}
+
+.projects {
+    background-color: grey;
+    grid-row: 2 / -1;
+}
+
+.announcements {
+    background-color: brown;
+}
+
+.trending-tab {
+    background-color: blanchedalmond;
+}
